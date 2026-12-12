@@ -22,7 +22,6 @@ Enlightenment System Monitor
 %doc AUTHORS
 %{_bindir}/%{name}
 %{_datadir}/applications/evisum.desktop
-%{_datadir}/evisum/images/*.png
 %{_iconsdir}/hicolor/*x*/apps/evisum.png
 %{_datadir}/evisum/themes/evisum.edj
 %{_iconsdir}/hicolor/*x*/apps/evisum_cpu.png
