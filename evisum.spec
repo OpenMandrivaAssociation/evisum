@@ -1,19 +1,19 @@
 %define	efl_version 1.29.0
 Summary:	Enlightenment System Monitor
 Name:		evisum
-Version:	1.0.0
+Version:	2.0.21
 Release:	1
-License:	GPLv22
+License:	GPLv2+
 Group:		Graphical desktop/Enlightenment
 URL:		https://www.enlightenment.org/
 Source:		https://download.enlightenment.org/rel/apps/%{name}/%{name}-%{version}.tar.xz
 
 BuildRequires:	e
 BuildRequires:  meson
-BuildRequires:	pkgconfig(efl) => %{efl_version}
+BuildRequires:	pkgconfig(efl) >= %{efl_version}
 
-Requires:	efl => %{efl_version}
-Requires: e => 0.28.0
+Requires:	efl >= %{efl_version}
+Requires: e >= 0.28.0
 
 %description
 Enlightenment System Monitor
