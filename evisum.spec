@@ -1,3 +1,5 @@
+%define devname %mklibname -d evisum
+
 %define	efl_version 1.29.0
 Summary:	Enlightenment System Monitor
 Name:		evisum
@@ -18,14 +20,33 @@ Requires: e >= 0.28.0
 %description
 Enlightenment System Monitor
 
+%package -n %{devname}
+Summary:        Development files for %{name}
+Requires:	%{name} = %{EVRD}
+
+%description -n %{devname}
+This package contains development files for %{name}.
+
 %files
 %doc AUTHORS
+%doc %{_datadir}evisum/AUTHORS
+%doc %{_datadir}evisum/COPYING
+%doc %{_datadir}evisum/CREDITS
 %{_bindir}/%{name}
+%{_bindir}/enigmatic*
+%{_libdir}/libenigmatic_client.so.0
+%{_libdir}/libenigmatic_client.so.2.0.21
 %{_datadir}/applications/evisum.desktop
 %{_iconsdir}/hicolor/*x*/apps/evisum.png
-%{_datadir}/evisum/themes/evisum.edj
+%{_datadir}/evisum/themes/
 %{_iconsdir}/hicolor/*x*/apps/evisum_cpu.png
 %{_iconsdir}/hicolor/*x*/apps/evisum_mem.png
+%{_iconsdir}/hicolor/scalable/apps/evisum.svg
+
+%files -n %{devname}
+%{_includedir}/enigmatic/
+%{_libdir}/libenigmatic_client.so
+%{_libdir}/pkgconfig/enigmatic_client.pc
 
 #----------------------------------------------------------------------------
 
