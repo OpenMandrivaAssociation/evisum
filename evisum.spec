@@ -29,9 +29,9 @@ This package contains development files for %{name}.
 
 %files
 %doc AUTHORS
-%doc %{_datadir}evisum/AUTHORS
-%doc %{_datadir}evisum/COPYING
-%doc %{_datadir}evisum/CREDITS
+%doc %{_datadir}/evisum/AUTHORS
+%doc %{_datadir}/evisum/COPYING
+%doc %{_datadir}/evisum/CREDITS
 %{_bindir}/%{name}
 %{_bindir}/enigmatic*
 %{_libdir}/libenigmatic_client.so.0
