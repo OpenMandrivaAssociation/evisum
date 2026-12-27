@@ -3,7 +3,7 @@
 %define	efl_version 1.29.0
 Summary:	Enlightenment System Monitor
 Name:		evisum
-Version:	2.0.21
+Version:	3.0.0
 Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/Enlightenment
@@ -35,7 +35,7 @@ This package contains development files for %{name}.
 %{_bindir}/%{name}
 %{_bindir}/enigmatic*
 %{_libdir}/libenigmatic_client.so.0
-%{_libdir}/libenigmatic_client.so.2.0.21
+%{_libdir}/libenigmatic_client.so.%{version}
 %{_datadir}/applications/evisum.desktop
 %{_iconsdir}/hicolor/*x*/apps/evisum.png
 %{_datadir}/evisum/themes/
