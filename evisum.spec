@@ -30,16 +30,21 @@ This package contains development files for %{name}.
 %files
 %doc %{_datadir}/evisum/COPYING
 %doc %{_datadir}/evisum/CREDITS
+%doc %{_datadir}/doc/experience/
+%doc %{_datadir}/evisum/AUTHORS
 %{_bindir}/%{name}
 %{_bindir}/enigmatic*
+%{_bindir}/experience
 %{_libdir}/libenigmatic_client.so.0
 %{_libdir}/libenigmatic_client.so.%{version}
 %{_datadir}/applications/evisum.desktop
+%{_datadir}/applications/experience.desktop
 %{_iconsdir}/hicolor/*x*/apps/evisum.png
 %{_datadir}/evisum/themes/
 %{_iconsdir}/hicolor/*x*/apps/evisum_cpu.png
 %{_iconsdir}/hicolor/*x*/apps/evisum_mem.png
 %{_iconsdir}/hicolor/scalable/apps/evisum.svg
+%{_iconsdir}/hicolor/scalable/apps/experience.svg
 
 %files -n %{devname}
 %{_includedir}/enigmatic/
